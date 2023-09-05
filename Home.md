@@ -1,3 +1,13 @@
-# Prerequisites
-* pythona > 3.8
-* Visual Code Studio
+# Introduction
+
+# Instruction
+
+# Assumtions
+
+# Instalation
+
+# Stack
+
+# Implements
+
+# Authors
