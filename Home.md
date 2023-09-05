@@ -15,9 +15,18 @@ Rules:
 
 1. Board: The game is played on a square board with a specified size. The standard board is 3x3, but you can also play on larger boards like 4x4, 5x5 or 6x6 depending on your choice.
 
+![image](https://github.com/mpiek-agh/tictactoe_npg/assets/81173303/f9e6c88f-5aa1-4fa5-9d14-389105042b21)
+
+
 2. Players: The game is played by two players or one player against the computer. One player choose name and a symbol from X, O, #, $, %, &, M, W, and the color from Cyan, Magenta, Blue, Green, Red, Yellow the other player chooses a symbol and a color different from the first one. 
 
+![image](https://github.com/mpiek-agh/tictactoe_npg/assets/81173303/5620d373-64c6-44c1-b3fb-3600dc42b3fb)
+
+
 3. Moves: Players take turns making moves by placing their symbols on the board. Choose a place of your symbol by arrows or letters (w,s,a,d,k,l,i,j) and enter.
+
+![image](https://github.com/mpiek-agh/tictactoe_npg/assets/81173303/1d86d197-7bd2-42f3-a494-068f6c202440)
+
 
 4. Victory: The game ends when one of the players forms three or more of their symbols in a row - horizontally, vertically, or diagonally. That player wins the round.
 
@@ -25,9 +34,15 @@ Rules:
 
 6. Undo Move: you may have the option to undo your last move. Depends of confirmation.
 
+![image](https://github.com/mpiek-agh/tictactoe_npg/assets/81173303/94387cb4-2d62-44a1-ae72-4a281a5191d5)
+
+
 7. Statistics: Keep track of win statistics for different players. You can check your achievements in the game.
 
 8. Time Mode: There is a time mode where each player has limited time to make a move. You can choose a time of 15, 30, 60, 75, 90, 105 or 120 seconds.
+
+![image](https://github.com/mpiek-agh/tictactoe_npg/assets/81173303/64493fc5-237e-43a9-a4bb-964485cc2222)
+
 
 
 Strategy:
