@@ -8,6 +8,34 @@ The game requires strategic thinking to block the opponent while simultaneously 
 
 # Instruction
 
+The goal of the game:
+The objective of the game of Tic-Tac-Toe is to place three or more of your symbols in a row - horizontally, vertically, or diagonally - on the grid board. The player who achieves this wins the round.
+
+Rules:
+
+1. Board: The game is played on a square board with a specified size. The standard board is 3x3, but you can also play on larger boards like 4x4, 5x5 or 6x6 depending on your choice.
+
+2. Players: The game is played by two players or one player against the computer. One player choose name and a symbol from X, O, #, $, %, &, M, W, and the color from Cyan, Magenta, Blue, Green, Red, Yellow the other player chooses a symbol and a color different from the first one. 
+
+3. Moves: Players take turns making moves by placing their symbols on the board. Choose a place of your symbol by arrows or letters (w,s,a,d,k,l,i,j) and enter.
+
+4. Victory: The game ends when one of the players forms three or more of their symbols in a row - horizontally, vertically, or diagonally. That player wins the round.
+
+5. Draw: If the board is filled, and no player achieves victory, the game ends in a draw.
+
+6. Undo Move: you may have the option to undo your last move. Depends of confirmation.
+
+7. Statistics: Keep track of win statistics for different players. You can check your achievements in the game.
+
+8. Time Mode: There is a time mode where each player has limited time to make a move. You can choose a time of 15, 30, 60, 75, 90, 105 or 120 seconds.
+
+
+Strategy:
+
+-- Try to block your opponent, preventing them from forming three symbols in a row.
+
+-- Simultaneously, aim to create your own line of symbols to achieve victory.
+
 # Assumtions
 
 1. Playable on boards of 3x3, 4x4, and 5x5.
