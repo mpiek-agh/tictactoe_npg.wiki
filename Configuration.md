@@ -1,5 +1,11 @@
 # Prerequisites
 
+1. Python > 3.8
+2. Visual Studio Code
+
 # Instalation
 
-# Uninstall
+1. Download the archive from the repository. --> https://github.com/mpiek-agh/tictactoe_npg.git
+2. Extract the archive to the main game folder.
+3. Launch the game using Visual Studio Code.
+
