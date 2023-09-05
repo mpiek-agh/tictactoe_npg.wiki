@@ -51,7 +51,7 @@ Strategy:
 
 -- Simultaneously, aim to create your own line of symbols to achieve victory.
 
-# Assumtions
+# Features
 
 1. Playable on boards of 3x3, 4x4, and 5x5.
 2. Playing against the computer.
@@ -64,7 +64,7 @@ Strategy:
 
 1. Download the archive from the repository. --> https://github.com/mpiek-agh/tictactoe_npg.git
 2. Extract the archive to the main game folder.
-3. Launch the game using Visual Studio Code.
+3. Launch the game using Visual Studio Code or using the terminal.
 
 # Stack
 
@@ -90,4 +90,4 @@ Strategy:
 1. Kamil Drożdż
 2. Kacper Nowakowski
 3. Adam Palka
-4. 
+4. -
