@@ -19,15 +19,19 @@ The game requires strategic thinking to block the opponent while simultaneously 
 
 # Instalation
 
+1. Download the archive from the repository. --> https://github.com/mpiek-agh/tictactoe_npg.git
+2. Extract the archive to the main game folder.
+3. Launch the game using Visual Studio Code.
+
 # Stack
 
 1. Python > 3.8
 
 2. Curses:
 
-https://docs.python.org/3/howto/curses.html 
+--> https://docs.python.org/3/howto/curses.html 
 
-https://www.youtube.com/watch?v=Db4oc8qc9RU 
+--> https://www.youtube.com/watch?v=Db4oc8qc9RU 
 
 # Implements
 
