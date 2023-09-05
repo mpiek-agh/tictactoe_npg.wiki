@@ -76,14 +76,6 @@ Strategy:
 
 --> https://www.youtube.com/watch?v=Db4oc8qc9RU 
 
-# Implements
-
-1. Meta messanger 
-2. Discord 
-3. Microsoft OneDrive 
-4. Trello 
-5. GitHub 
-6. VScode – live share 
 
 # Standards
 
@@ -98,4 +90,4 @@ Strategy:
 1. Kamil Drożdż
 2. Kacper Nowakowski
 3. Adam Palka
-4. Michał Piekutowski
+4. 
