@@ -83,7 +83,7 @@ Strategy:
 2. Comments in Polish.
 3. File names - snake_case.
 4. Variable and function names - snake_case.
-5.Class names - CamelCase.
+5. Class names - CamelCase.
 
 # Authors
 
