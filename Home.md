@@ -51,6 +51,10 @@ Strategy:
 
 -- Simultaneously, aim to create your own line of symbols to achieve victory.
 
+# Game with computer
+
+"Gra z komputerem" feature is based on minimax algorythm. To find a perfect way to win computer simulates possible further moves of it's opponent for current state of game board. First turn is being randomly chosen between player or computer move. Goal is to beat computer's algorythm and beacome a winner.
+
 # Features
 
 1. Playable on boards of 3x3, 4x4, and 5x5.
